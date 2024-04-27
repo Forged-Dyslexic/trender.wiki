@@ -9,4 +9,4 @@ Please review the documentation before implementing Trender into your next proje
 
 |Function name | Short Discription |
 | --- | --- |
-|(real_pixel)[]| Displayes half of a pixel |
+|(real_pixel)[https://github.com/Forged-Dyslexic/trender/wiki/real_pixel]| Displayes half of a pixel |
