@@ -2,14 +2,20 @@ Welcome to the Trender wiki!
 
 Please review the documentation before implementing Trender into your next project. \
 
-
 > [!IMPORTANT]  
-> This repository will have spelling errors as I am dyslexic. I try my best to fix these mistakes as soon as I know. To let me know, please create a [Issue](https://github.com/Forged-Dyslexic/trender/issues).
+> This repository will have spelling errors as I am dyslexic. I try my best to fix these mistakes as soon as I know. To let me know, please create a [Issue](https://github.com/Forged-Dyslexic/trender/issues) with the spelling error tag.
 
+The grid system of Trender is reversed to what you would normally see in something like [Desmos](https://www.desmos.com/).
+
+Here is a visualization of the grid system:
+
+![Alt text](/Pixles.png "Grid system visual")
+
+The BLUE square represents a real_pixel and the RED square represents the pixel function
 
 |Function name | Short Description |
 | --- | --- |
-|[real_pixel](https://github.com/Forged-Dyslexic/trender/wiki/real_pixel)| Displays half of a pixel |
+|[real_pixel](real_pixel.md)| Displays half of a pixel |
 |[pixel]() | Displays the real_pixel side by side to display a square |
 |[fill_row]() | Fills row of pixels with a specific color|
 |[fill_colum]() | Fills column with a specific color|
